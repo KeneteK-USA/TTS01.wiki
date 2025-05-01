@@ -1,1 +1,0 @@
-KeneteK all rights reserved
